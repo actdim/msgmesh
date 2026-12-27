@@ -28,9 +28,9 @@
 - [ ] `(debt)` [unsubscribe-alias-handle](ISSUES/debt--unsubscribe-alias-handle.md)
 
 ## Done (recent)
-- [x] `(task)` [adopt-dev-config](ISSUES/done/task--adopt-dev-config.md)
-- [x] `(feat)` [async-publish-and-backpressure](ISSUES/done/feat--async-publish-and-backpressure.md)
-- [x] `(task)` [standardize-lockfile](ISSUES/done/task--standardize-lockfile.md)
-- [x] `(bug)` [request-timeout-timer-leak](ISSUES/done/bug--request-timeout-timer-leak.md)
-- [x] `(task)` [separate-docs-and-vitepress-build](ISSUES/done/task--separate-docs-and-vitepress-build.md)
+- [x] `(task)` [adopt-dev-config](ISSUES/done/2026/11/task--adopt-dev-config.md)
+- [x] `(feat)` [async-publish-and-backpressure](ISSUES/done/2026/11/feat--async-publish-and-backpressure.md)
+- [x] `(task)` [standardize-lockfile](ISSUES/done/2026/10/task--standardize-lockfile.md)
+- [x] `(bug)` [request-timeout-timer-leak](ISSUES/done/2026/10/bug--request-timeout-timer-leak.md)
+- [x] `(task)` [separate-docs-and-vitepress-build](ISSUES/done/2026/10/task--separate-docs-and-vitepress-build.md)
 <!-- 10 older completed issue(s) archived in .along/ISSUES/done/ -->
