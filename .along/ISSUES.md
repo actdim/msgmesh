@@ -1,7 +1,7 @@
 # Active Issues
 
 ## Active
-<!-- No active issues -->
+- [ ] `(docs)` [server-rendering-rules](ISSUES/docs--server-rendering-rules.md)
 
 ## Backlog
 - [ ] `(task)` [docs-static-publish](ISSUES/task--docs-static-publish.md)

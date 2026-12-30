@@ -650,6 +650,7 @@ If change affects API shape or build artifacts, also run:
 - **Flow control never gates `out`, `error` or cancel messages**: they go through `publish()` directly. Gating `out` would deadlock a provider that itself calls `request()` on a limited channel. Keep new internal publishes on `publish()`, not `dispatch()`.
 - **`skipped` and `on()`-only channels hold flow control slots until `leaseTimeout`**: no `out` answer is published for them. Auto-ack (`feat--ack-nack-support`) will close this gap.
 - **`send()` options were ignored before flow control**: `timeout` / `abortSignal` now bound slot waiting on flow-controlled channels only; they still do nothing on other channels.
+- **A bus shared by a server process leaks messages between visitors**: with SSR create a new bus for every render and keep one bus only in the browser. See `docs/topic--04-advanced-patterns.md`, "Server Rendering (SSR)".
 
 ## Dynstruct UI Integration & Pure Event-Driven Architecture
 
