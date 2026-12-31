@@ -1,7 +1,7 @@
 # Active Issues
 
 ## Active
-- [ ] `(docs)` [server-rendering-rules](ISSUES/docs--server-rendering-rules.md)
+<!-- No active issues -->
 
 ## Backlog
 - [ ] `(task)` [docs-static-publish](ISSUES/task--docs-static-publish.md)
@@ -28,9 +28,9 @@
 - [ ] `(debt)` [unsubscribe-alias-handle](ISSUES/debt--unsubscribe-alias-handle.md)
 
 ## Done (recent)
+- [x] `(docs)` [server-rendering-rules](ISSUES/done/2026/12/docs--server-rendering-rules.md)
 - [x] `(task)` [adopt-dev-config](ISSUES/done/2026/11/task--adopt-dev-config.md)
 - [x] `(feat)` [async-publish-and-backpressure](ISSUES/done/2026/11/feat--async-publish-and-backpressure.md)
 - [x] `(task)` [standardize-lockfile](ISSUES/done/2026/10/task--standardize-lockfile.md)
 - [x] `(bug)` [request-timeout-timer-leak](ISSUES/done/2026/10/bug--request-timeout-timer-leak.md)
-- [x] `(task)` [separate-docs-and-vitepress-build](ISSUES/done/2026/10/task--separate-docs-and-vitepress-build.md)
-<!-- 10 older completed issue(s) archived in .along/ISSUES/done/ -->
+<!-- 11 older completed issue(s) archived in .along/ISSUES/done/ -->
