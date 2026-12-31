@@ -420,31 +420,11 @@ export function setupApiAdapters(bus: MsgBus<any>) {
 
 ---
 
-## Server Rendering (SSR)
+## Bus Lifetime
 
-A server process handles many visitors at once, so a bus shared by the process would deliver messages of one visitor to
-another. Create the bus with one function that knows where it runs:
-
-```typescript
-let browserBus: MsgBus<AppMsgStruct> | undefined;
-
-export function getSiteBus(apiBaseUrl: string): MsgBus<AppMsgStruct> {
-    if (typeof window === 'undefined') {
-        return createSiteBus(apiBaseUrl); // a new bus for every render
-    }
-    browserBus ??= createSiteBus(apiBaseUrl); // one bus for all components of the page
-
-    return browserBus;
-}
-```
-
-1. **Server: a new bus for every render.** Never keep it in a module variable.
-2. **Browser: one bus for the page.** Independent components (Astro islands) share nothing else.
-3. **The same channels on both sides.** Adapters are registered in `createSiteBus`, so `bus.request(...)` is the same call
-   on the server and in the browser; only the base address differs.
-4. **Only public data goes into a shared cache.** Data of a visitor (token, cookie, anything that depends on them) never
-   goes into a cache or a bus that outlives the request.
-5. **Every request has a timeout.** A page must open without the data when the provider does not answer.
+A bus delivers every message to all its subscribers. In a process that serves several clients at once, such as a server,
+create a separate bus for each request: a bus kept in a module variable would deliver messages of one client to another.
+In a browser, one bus for the page is enough.
 
 ---
 

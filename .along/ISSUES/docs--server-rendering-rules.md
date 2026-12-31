@@ -15,13 +15,12 @@ related: []
 
 # Rules for server rendering (SSR)
 
-A server process renders pages for many visitors. A bus shared by the process would deliver messages of one visitor to
-another; no document said so.
+No document said that one bus must not serve several clients of a process.
 
 ## Requirements
-- REQ-1: `docs/topic--04-advanced-patterns.md` MUST describe one bus per render on the server and one bus in the browser, with an example.
+- REQ-1: `docs/topic--04-advanced-patterns.md` MUST describe the lifetime of a bus.
 - REQ-2: `AGENTS.md` MUST list the shared bus among the common pitfalls.
 
 ## Acceptance Criteria
-- [x] Both documents say it, links work
+- [x] The documents say it, links work, nothing refers to a particular application
 - [x] No code changes, so there are no tests
